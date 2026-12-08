@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="580" viewBox="0 0 1040 580" role="img" aria-labelledby="svg-title">
+<title id="svg-title">TraceForge Open-Core 架构 — 版本化 JSON IR v1 契约边界</title>
+<defs>
+  <clipPath id="tf-arch-clip"><rect x="0" y="0" width="1040" height="580" rx="16"/></clipPath>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+    <path d="M0 1 L9 5 L0 9 Z" fill="#2563eb"/>
+  </marker>
+  <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+    <path d="M0 1 L9 5 L0 9 Z" fill="#0f766e"/>
+  </marker>
+  <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+    <path d="M0 1 L9 5 L0 9 Z" fill="#b45309"/>
+  </marker>
+  <marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+    <path d="M0 1 L9 5 L0 9 Z" fill="#475569"/>
+  </marker>
+</defs>
+<g clip-path="url(#tf-arch-clip)" font-family="Arial, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif">
+  <rect x="0" y="0" width="1040" height="580" rx="16" fill="#f4f7fb" stroke="#c8dcf7" stroke-width="1.5"/>
+  <rect x="0" y="0" width="1040" height="64" fill="#102d5d"/>
+  <rect x="20" y="20" width="8" height="24" rx="4" fill="#38bdf8"/>
+  <text x="40" y="31" font-size="18" font-weight="700" fill="#ffffff">TraceForge Open-Core 架构 — 版本化 JSON IR v1 契约边界</text>
+  <text x="40" y="49" font-size="12" fill="#bfdbfe">MIT 开源 KiCad 10 适配层与基准套件，通过严格契约与闭源 Rust 核心 (router-cli) 解耦</text>
+  <text x="24" y="86" font-size="13" font-weight="700" fill="#1e293b">开源层 (本仓库 · MIT License)</text>
+  <rect x="24" y="96" width="320" height="152" rx="12" fill="#ffffff" stroke="#ccdbef" stroke-width="1.5"/>
+  <rect x="24" y="96" width="320" height="6" rx="3" fill="#2563eb"/>
+  <text x="40" y="126" font-size="14.5" font-weight="700" fill="#0f172a">KiCad 10 Python 适配层</text>
+  <rect x="270.0" y="110" width="62.0" height="22" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="301.0" y="125" font-size="10.5" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="700" text-anchor="middle" fill="#2563eb">Python</text>
+  <text x="40" y="145" font-size="11.5" fill="#475569">adapters/kicad-python/</text>
+  <circle cx="46" cy="164" r="2.5" fill="#2563eb"/>
+  <text x="56" y="168" font-size="11.5" fill="#334155">router_bridge.py — pcbnew 桥接</text>
+  <circle cx="46" cy="184" r="2.5" fill="#2563eb"/>
+  <text x="56" y="188" font-size="11.5" fill="#334155">staged_board.py — /tmp 三件套隔离</text>
+  <circle cx="46" cy="204" r="2.5" fill="#2563eb"/>
+  <text x="56" y="208" font-size="11.5" fill="#334155">silkscreen_solver.py — 向量化丝印</text>
+  <rect x="360" y="96" width="320" height="152" rx="12" fill="#ffffff" stroke="#ccdbef" stroke-width="1.5"/>
+  <rect x="360" y="96" width="320" height="6" rx="3" fill="#0f766e"/>
+  <text x="376" y="126" font-size="14.5" font-weight="700" fill="#0f172a">基准与差分 DRC 套件</text>
+  <rect x="589.0" y="110" width="79.0" height="22" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="628.5" y="125" font-size="10.5" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="700" text-anchor="middle" fill="#0f766e">14 Boards</text>
+  <text x="376" y="145" font-size="11.5" fill="#475569">benchmarks/</text>
+  <circle cx="382" cy="164" r="2.5" fill="#0f766e"/>
+  <text x="392" y="168" font-size="11.5" fill="#334155">14 块开源 KiCad 语料 (2L/4L/6L)</text>
+  <circle cx="382" cy="184" r="2.5" fill="#0f766e"/>
+  <text x="392" y="188" font-size="11.5" fill="#334155">diff_drc_harness.py (vs kicad-cli)</text>
+  <circle cx="382" cy="204" r="2.5" fill="#0f766e"/>
+  <text x="392" y="208" font-size="11.5" fill="#334155">multi_run_eval &amp; Pareto 归因</text>
+  <rect x="696" y="96" width="320" height="152" rx="12" fill="#ffffff" stroke="#ccdbef" stroke-width="1.5"/>
+  <rect x="696" y="96" width="320" height="6" rx="3" fill="#b45309"/>
+  <text x="712" y="126" font-size="14.5" font-weight="700" fill="#0f172a">跨平台二进制安装器</text>
+  <rect x="939.0" y="110" width="65.0" height="22" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="971.5" y="125" font-size="10.5" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="700" text-anchor="middle" fill="#b45309">SHA-256</text>
+  <text x="712" y="145" font-size="11.5" fill="#475569">scripts/install_router_cli.py</text>
+  <circle cx="718" cy="164" r="2.5" fill="#b45309"/>
+  <text x="728" y="168" font-size="11.5" fill="#334155">SHA-256 校验预编译 router-cli</text>
+  <circle cx="718" cy="184" r="2.5" fill="#b45309"/>
+  <text x="728" y="188" font-size="11.5" fill="#334155">支持 GitHub Releases 或离线路径</text>
+  <circle cx="718" cy="204" r="2.5" fill="#b45309"/>
+  <text x="728" y="208" font-size="11.5" fill="#334155">TRACEFORGE_BIN 环境变量覆盖</text>
+  <line x1="184" y1="248" x2="184" y2="274" stroke="#2563eb" stroke-width="2" marker-end="url(#arr-blue)"/>
+  <line x1="520" y1="248" x2="520" y2="274" stroke="#2563eb" stroke-width="2" marker-end="url(#arr-blue)"/>
+  <line x1="856" y1="248" x2="856" y2="274" stroke="#2563eb" stroke-width="2" marker-end="url(#arr-blue)"/>
+  <rect x="24" y="280" width="992" height="114" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="44" y="305" font-size="14" font-weight="700" fill="#102d5d">版本化契约膜：JSON IR v1 (schema_version = "1.0" · docs/IR_V1_SPEC.md)</text>
+  <rect x="44" y="318" width="468" height="60" rx="8" fill="#ffffff" stroke="#93c5fd"/>
+  <text x="278" y="340" font-size="12" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="700" text-anchor="middle" fill="#1d4ed8">输入: BoardIr</text>
+  <text x="278" y="361" font-size="11" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" text-anchor="middle" fill="#475569">outline · layers · netclasses · spatial_rules · pads</text>
+  <rect x="528" y="318" width="468" height="60" rx="8" fill="#ffffff" stroke="#5eead4"/>
+  <text x="762" y="340" font-size="12" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="700" text-anchor="middle" fill="#0f766e">输出: RouteResultIr</text>
+  <text x="762" y="361" font-size="11" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" text-anchor="middle" fill="#475569">committed_tracks/vias · ripped_* · diagnostics</text>
+  <line x1="360" y1="394" x2="360" y2="420" stroke="#b45309" stroke-width="2" marker-end="url(#arr-amber)"/>
+  <line x1="680" y1="424" x2="680" y2="398" stroke="#0f766e" stroke-width="2" marker-end="url(#arr-teal)"/>
+  <rect x="24" y="426" width="992" height="134" rx="12" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <rect x="24" y="426" width="992" height="6" rx="3" fill="#b45309"/>
+  <text x="44" y="456" font-size="15" font-weight="700" fill="#ffffff">闭源核心引擎 (router-cli 原生剥离二进制)</text>
+  <rect x="44" y="474" width="468" height="32" rx="6" fill="#1e293b" stroke="#334155"/>
+  <circle cx="60" cy="490" r="3.5" fill="#f59e0b"/>
+  <text x="72" y="494" font-size="11.5" fill="#e2e8f0">多分辨率 3D 网格 PathFinder 协商</text>
+  <rect x="528" y="474" width="468" height="32" rx="6" fill="#1e293b" stroke="#334155"/>
+  <circle cx="544" cy="490" r="3.5" fill="#f59e0b"/>
+  <text x="556" y="494" font-size="11.5" fill="#e2e8f0">rstar 连续几何 DRC 内核 (verify-drc)</text>
+  <rect x="44" y="514" width="468" height="32" rx="6" fill="#1e293b" stroke="#334155"/>
+  <circle cx="60" cy="530" r="3.5" fill="#f59e0b"/>
+  <text x="72" y="534" font-size="11.5" fill="#e2e8f0">分阶段总线对齐 &amp; 参考/分割平面保护</text>
+  <rect x="528" y="514" width="468" height="32" rx="6" fill="#1e293b" stroke="#334155"/>
+  <circle cx="544" cy="530" r="3.5" fill="#f59e0b"/>
+  <text x="556" y="534" font-size="11.5" fill="#e2e8f0">45° 八向线迹平滑 (gloss) &amp; micro-eco</text>
+</g>
+</svg>

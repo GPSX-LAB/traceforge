@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="390" viewBox="0 0 1040 390" role="img" aria-labelledby="svg-title">
+<title id="svg-title">TraceForge 基准语料库与规则规格总览</title>
+<defs>
+  <clipPath id="tf-dash-clip"><rect x="0" y="0" width="1040" height="390" rx="16"/></clipPath>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+    <path d="M0 1 L9 5 L0 9 Z" fill="#2563eb"/>
+  </marker>
+  <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+    <path d="M0 1 L9 5 L0 9 Z" fill="#0f766e"/>
+  </marker>
+  <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+    <path d="M0 1 L9 5 L0 9 Z" fill="#b45309"/>
+  </marker>
+  <marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+    <path d="M0 1 L9 5 L0 9 Z" fill="#475569"/>
+  </marker>
+</defs>
+<g clip-path="url(#tf-dash-clip)" font-family="Arial, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif">
+  <rect x="0" y="0" width="1040" height="390" rx="16" fill="#f4f7fb" stroke="#c8dcf7" stroke-width="1.5"/>
+  <rect x="0" y="0" width="1040" height="64" fill="#102d5d"/>
+  <rect x="20" y="20" width="8" height="24" rx="4" fill="#38bdf8"/>
+  <text x="40" y="31" font-size="18" font-weight="700" fill="#ffffff">TraceForge 基准语料库与规则规格总览</text>
+  <text x="40" y="49" font-size="12" fill="#bfdbfe">来自 corpus_manifest.yaml 与 docs/IR_V1_SPEC.md 的 14 块开源 KiCad 实板与工艺约束</text>
+  <rect x="24" y="84" width="316" height="284" rx="12" fill="#ffffff" stroke="#ccdbef" stroke-width="1.5"/>
+  <rect x="24" y="84" width="316" height="6" rx="3" fill="#2563eb"/>
+  <text x="40" y="114" font-size="15" font-weight="700" fill="#102d5d">14 块开源 KiCad 测试板</text>
+  <text x="40" y="132" font-size="11.5" fill="#475569">覆盖 2 层 / 4 层 / 6 层主流设计</text>
+  <text x="40" y="158" font-size="12" font-weight="600" fill="#334155">2 层板 (3 块)</text>
+  <text x="320" y="158" font-size="11.5" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="700" text-anchor="end" fill="#2563eb">3</text>
+  <rect x="40" y="166" width="280" height="14" rx="4" fill="#eef2f7"/>
+  <rect x="40" y="166" width="95" height="14" rx="4" fill="#2563eb"/>
+  <text x="40" y="210" font-size="12" font-weight="600" fill="#334155">4 层板 (9 块)</text>
+  <text x="320" y="210" font-size="11.5" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="700" text-anchor="end" fill="#0f766e">9</text>
+  <rect x="40" y="218" width="280" height="14" rx="4" fill="#eef2f7"/>
+  <rect x="40" y="218" width="280" height="14" rx="4" fill="#0f766e"/>
+  <text x="40" y="262" font-size="12" font-weight="600" fill="#334155">6 层板 (2 块)</text>
+  <text x="320" y="262" font-size="11.5" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="700" text-anchor="end" fill="#b45309">2</text>
+  <rect x="40" y="270" width="280" height="14" rx="4" fill="#eef2f7"/>
+  <rect x="40" y="270" width="65" height="14" rx="4" fill="#b45309"/>
+  <rect x="40" y="314" width="284" height="38" rx="8" fill="#f1f6ff" stroke="#ccdbef"/>
+  <text x="182" y="337" font-size="10.5" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="600" text-anchor="middle" fill="#102d5d">ESP32-S3 · LPDDR4 · pico-ice · BMI330</text>
+  <rect x="362" y="84" width="316" height="284" rx="12" fill="#ffffff" stroke="#ccdbef" stroke-width="1.5"/>
+  <rect x="362" y="84" width="316" height="6" rx="3" fill="#0f766e"/>
+  <text x="378" y="114" font-size="15" font-weight="700" fill="#102d5d">JLCPCB 工艺底线与平面规则</text>
+  <text x="378" y="132" font-size="11.5" fill="#475569">写入 corpus_manifest &amp; IR v1</text>
+  <rect x="378" y="148" width="284" height="34" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="378" y="148" width="4" height="34" rx="2" fill="#2563eb"/>
+  <text x="390" y="169" font-size="11.5" font-weight="600" fill="#334155">2L 线宽/间距</text>
+  <text x="652" y="169" font-size="10.5" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="700" text-anchor="end" fill="#0f172a">0.127 / 0.127 mm</text>
+  <rect x="378" y="190" width="284" height="34" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="378" y="190" width="4" height="34" rx="2" fill="#2563eb"/>
+  <text x="390" y="211" font-size="11.5" font-weight="600" fill="#334155">2L 过孔孔/盘</text>
+  <text x="652" y="211" font-size="10.5" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="700" text-anchor="end" fill="#0f172a">0.300 / 0.450 mm</text>
+  <rect x="378" y="232" width="284" height="34" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="378" y="232" width="4" height="34" rx="2" fill="#0f766e"/>
+  <text x="390" y="253" font-size="11.5" font-weight="600" fill="#334155">4L/6L 线宽/间距</text>
+  <text x="652" y="253" font-size="10.5" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="700" text-anchor="end" fill="#0f172a">0.090 / 0.090 mm</text>
+  <rect x="378" y="274" width="284" height="34" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="378" y="274" width="4" height="34" rx="2" fill="#0f766e"/>
+  <text x="390" y="295" font-size="11.5" font-weight="600" fill="#334155">4L/6L 过孔孔/盘</text>
+  <text x="652" y="295" font-size="10.5" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="700" text-anchor="end" fill="#0f172a">0.150 / 0.300 mm</text>
+  <rect x="378" y="316" width="284" height="34" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="378" y="316" width="4" height="34" rx="2" fill="#b45309"/>
+  <text x="390" y="337" font-size="11.5" font-weight="600" fill="#334155">reference_plane</text>
+  <text x="652" y="337" font-size="10.5" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="700" text-anchor="end" fill="#0f172a">0 条信号走线</text>
+  <rect x="700" y="84" width="316" height="284" rx="12" fill="#ffffff" stroke="#ccdbef" stroke-width="1.5"/>
+  <rect x="700" y="84" width="316" height="6" rx="3" fill="#b45309"/>
+  <text x="716" y="114" font-size="15" font-weight="700" fill="#102d5d">7 条 CLI 子命令与评估框架</text>
+  <text x="716" y="132" font-size="11.5" fill="#475569">IR v1 接口与 S1/S2 评分体系</text>
+  <rect x="716" y="148" width="284" height="34" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="716" y="148" width="4" height="34" rx="2" fill="#b45309"/>
+  <text x="728" y="169" font-size="11.5" font-weight="600" fill="#334155">核心求解</text>
+  <text x="990" y="169" font-size="10.5" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="700" text-anchor="end" fill="#0f172a">route · gloss · micro-eco</text>
+  <rect x="716" y="190" width="284" height="34" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="716" y="190" width="4" height="34" rx="2" fill="#0f766e"/>
+  <text x="728" y="211" font-size="11.5" font-weight="600" fill="#334155">校验诊断</text>
+  <text x="990" y="211" font-size="10.5" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="700" text-anchor="end" fill="#0f172a">verify · verify-drc · diagnose</text>
+  <rect x="716" y="232" width="284" height="34" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="716" y="232" width="4" height="34" rx="2" fill="#2563eb"/>
+  <text x="728" y="253" font-size="11.5" font-weight="600" fill="#334155">边界探测</text>
+  <text x="990" y="253" font-size="10.5" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="700" text-anchor="end" fill="#0f172a">probe-frontier</text>
+  <rect x="716" y="274" width="284" height="34" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="716" y="274" width="4" height="34" rx="2" fill="#0f766e"/>
+  <text x="728" y="295" font-size="11.5" font-weight="600" fill="#334155">S1/S2 评分</text>
+  <text x="990" y="295" font-size="10.5" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="700" text-anchor="end" fill="#0f172a">oss_scorecard.py</text>
+  <rect x="716" y="316" width="284" height="34" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="716" y="316" width="4" height="34" rx="2" fill="#2563eb"/>
+  <text x="728" y="337" font-size="11.5" font-weight="600" fill="#334155">稳健评估</text>
+  <text x="990" y="337" font-size="10.5" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="700" text-anchor="end" fill="#0f172a">multi_run · failure_pareto</text>
+</g>
+</svg>

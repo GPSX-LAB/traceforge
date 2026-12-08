@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="390" viewBox="0 0 1040 390" role="img" aria-labelledby="svg-title">
+<title id="svg-title">TraceForge Benchmark Corpus &amp; Spec Dashboard</title>
+<defs>
+  <clipPath id="tf-dash-clip"><rect x="0" y="0" width="1040" height="390" rx="16"/></clipPath>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+    <path d="M0 1 L9 5 L0 9 Z" fill="#2563eb"/>
+  </marker>
+  <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+    <path d="M0 1 L9 5 L0 9 Z" fill="#0f766e"/>
+  </marker>
+  <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+    <path d="M0 1 L9 5 L0 9 Z" fill="#b45309"/>
+  </marker>
+  <marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+    <path d="M0 1 L9 5 L0 9 Z" fill="#475569"/>
+  </marker>
+</defs>
+<g clip-path="url(#tf-dash-clip)" font-family="Arial, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif">
+  <rect x="0" y="0" width="1040" height="390" rx="16" fill="#f4f7fb" stroke="#c8dcf7" stroke-width="1.5"/>
+  <rect x="0" y="0" width="1040" height="64" fill="#102d5d"/>
+  <rect x="20" y="20" width="8" height="24" rx="4" fill="#38bdf8"/>
+  <text x="40" y="31" font-size="18" font-weight="700" fill="#ffffff">TraceForge Benchmark Corpus &amp; Spec Dashboard</text>
+  <text x="40" y="49" font-size="12" fill="#bfdbfe">Verified 14-board OSS KiCad corpus, JLCPCB fab floors, and CLI capabilities from repository manifests</text>
+  <rect x="24" y="84" width="316" height="284" rx="12" fill="#ffffff" stroke="#ccdbef" stroke-width="1.5"/>
+  <rect x="24" y="84" width="316" height="6" rx="3" fill="#2563eb"/>
+  <text x="40" y="114" font-size="15" font-weight="700" fill="#102d5d">14-Board OSS KiCad Corpus</text>
+  <text x="40" y="132" font-size="11.5" fill="#475569">Layer distribution across l1..l14</text>
+  <text x="40" y="158" font-size="12" font-weight="600" fill="#334155">2-Layer Boards</text>
+  <text x="320" y="158" font-size="11.5" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="700" text-anchor="end" fill="#2563eb">3 boards</text>
+  <rect x="40" y="166" width="280" height="14" rx="4" fill="#eef2f7"/>
+  <rect x="40" y="166" width="95" height="14" rx="4" fill="#2563eb"/>
+  <text x="40" y="210" font-size="12" font-weight="600" fill="#334155">4-Layer Boards</text>
+  <text x="320" y="210" font-size="11.5" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="700" text-anchor="end" fill="#0f766e">9 boards</text>
+  <rect x="40" y="218" width="280" height="14" rx="4" fill="#eef2f7"/>
+  <rect x="40" y="218" width="280" height="14" rx="4" fill="#0f766e"/>
+  <text x="40" y="262" font-size="12" font-weight="600" fill="#334155">6-Layer Boards</text>
+  <text x="320" y="262" font-size="11.5" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="700" text-anchor="end" fill="#b45309">2 boards</text>
+  <rect x="40" y="270" width="280" height="14" rx="4" fill="#eef2f7"/>
+  <rect x="40" y="270" width="65" height="14" rx="4" fill="#b45309"/>
+  <rect x="40" y="314" width="284" height="38" rx="8" fill="#f1f6ff" stroke="#ccdbef"/>
+  <text x="182" y="337" font-size="10.5" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="600" text-anchor="middle" fill="#102d5d">ESP32-S3 · LPDDR4 · pico-ice · BMI330</text>
+  <rect x="362" y="84" width="316" height="284" rx="12" fill="#ffffff" stroke="#ccdbef" stroke-width="1.5"/>
+  <rect x="362" y="84" width="316" height="6" rx="3" fill="#0f766e"/>
+  <text x="378" y="114" font-size="15" font-weight="700" fill="#102d5d">JLCPCB Fab Floors &amp; Layer Roles</text>
+  <text x="378" y="132" font-size="11.5" fill="#475569">corpus_manifest.yaml &amp; IR_V1_SPEC.md</text>
+  <rect x="378" y="148" width="284" height="34" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="378" y="148" width="4" height="34" rx="2" fill="#2563eb"/>
+  <text x="390" y="169" font-size="11.5" font-weight="600" fill="#334155">2L Track / Clear</text>
+  <text x="652" y="169" font-size="10.5" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="700" text-anchor="end" fill="#0f172a">0.127 / 0.127 mm</text>
+  <rect x="378" y="190" width="284" height="34" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="378" y="190" width="4" height="34" rx="2" fill="#2563eb"/>
+  <text x="390" y="211" font-size="11.5" font-weight="600" fill="#334155">2L Via Drill / Pad</text>
+  <text x="652" y="211" font-size="10.5" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="700" text-anchor="end" fill="#0f172a">0.300 / 0.450 mm</text>
+  <rect x="378" y="232" width="284" height="34" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="378" y="232" width="4" height="34" rx="2" fill="#0f766e"/>
+  <text x="390" y="253" font-size="11.5" font-weight="600" fill="#334155">4L/6L Track / Clear</text>
+  <text x="652" y="253" font-size="10.5" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="700" text-anchor="end" fill="#0f172a">0.090 / 0.090 mm</text>
+  <rect x="378" y="274" width="284" height="34" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="378" y="274" width="4" height="34" rx="2" fill="#0f766e"/>
+  <text x="390" y="295" font-size="11.5" font-weight="600" fill="#334155">4L/6L Via Drill / Pad</text>
+  <text x="652" y="295" font-size="10.5" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="700" text-anchor="end" fill="#0f172a">0.150 / 0.300 mm</text>
+  <rect x="378" y="316" width="284" height="34" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="378" y="316" width="4" height="34" rx="2" fill="#b45309"/>
+  <text x="390" y="337" font-size="11.5" font-weight="600" fill="#334155">reference_plane</text>
+  <text x="652" y="337" font-size="10.5" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="700" text-anchor="end" fill="#0f172a">0 signal tracks</text>
+  <rect x="700" y="84" width="316" height="284" rx="12" fill="#ffffff" stroke="#ccdbef" stroke-width="1.5"/>
+  <rect x="700" y="84" width="316" height="6" rx="3" fill="#b45309"/>
+  <text x="716" y="114" font-size="15" font-weight="700" fill="#102d5d">7 CLI Subcommands &amp; Eval Harness</text>
+  <text x="716" y="132" font-size="11.5" fill="#475569">router-cli IR v1 &amp; S1/S2 benchmarks</text>
+  <rect x="716" y="148" width="284" height="34" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="716" y="148" width="4" height="34" rx="2" fill="#b45309"/>
+  <text x="728" y="169" font-size="11.5" font-weight="600" fill="#334155">Routing</text>
+  <text x="990" y="169" font-size="10.5" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="700" text-anchor="end" fill="#0f172a">route · gloss · micro-eco</text>
+  <rect x="716" y="190" width="284" height="34" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="716" y="190" width="4" height="34" rx="2" fill="#0f766e"/>
+  <text x="728" y="211" font-size="11.5" font-weight="600" fill="#334155">Verify</text>
+  <text x="990" y="211" font-size="10.5" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="700" text-anchor="end" fill="#0f172a">verify · verify-drc · diagnose</text>
+  <rect x="716" y="232" width="284" height="34" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="716" y="232" width="4" height="34" rx="2" fill="#2563eb"/>
+  <text x="728" y="253" font-size="11.5" font-weight="600" fill="#334155">Frontier</text>
+  <text x="990" y="253" font-size="10.5" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="700" text-anchor="end" fill="#0f172a">probe-frontier</text>
+  <rect x="716" y="274" width="284" height="34" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="716" y="274" width="4" height="34" rx="2" fill="#0f766e"/>
+  <text x="728" y="295" font-size="11.5" font-weight="600" fill="#334155">Scorecard</text>
+  <text x="990" y="295" font-size="10.5" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="700" text-anchor="end" fill="#0f172a">oss_scorecard (S1 / S2)</text>
+  <rect x="716" y="316" width="284" height="34" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="716" y="316" width="4" height="34" rx="2" fill="#2563eb"/>
+  <text x="728" y="337" font-size="11.5" font-weight="600" fill="#334155">Eval Suite</text>
+  <text x="990" y="337" font-size="10.5" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="700" text-anchor="end" fill="#0f172a">multi_run · failure_pareto</text>
+</g>
+</svg>
