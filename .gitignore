@@ -1,0 +1,49 @@
+# Downloaded benchmarks, binaries & generated reports
+benchmarks/.oss_cache/
+benchmarks/diff_drc_report.json
+benchmarks/oss_corpus/*_s[12]_report.json
+benchmarks/oss_corpus/oracle_baseline.json
+bin/
+
+# Routing scratch & diagnostic outputs
+hist_cost_*.json
+*.ir.json
+*_nognd.png
+*.drc.json
+
+# Local process plans & retrospectives
+PLAN*.md
+*_PLAN.md
+*_PLAN_V*.md
+*_ROADMAP.md
+RETROSPECTIVE_*.md
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+
+# KiCad local artifacts
+*.kicad_prl
+*-backups/
+.history/
+fp-info-cache
+*.lck
+
+# Environment, editor & OS scratch
+.env
+.env.*
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+*.tmp
+*.log

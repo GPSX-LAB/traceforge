@@ -1,0 +1,237 @@
+version: 1
+fab_profiles:
+  jlc_standard:
+    two_layer:
+      min_track_width_mm: 0.127
+      min_clearance_mm: 0.127
+      min_via_drill_mm: 0.300
+      min_via_diameter_mm: 0.450
+    multi_layer:
+      min_track_width_mm: 0.090
+      min_clearance_mm: 0.090
+      min_via_drill_mm: 0.150
+      min_via_diameter_mm: 0.300
+
+boards:
+  - id: l1_2l_sensor
+    lesson: 1
+    name: "SparkFun Qwiic IMU BMI330"
+    repo_url: "https://github.com/sparkfun/SparkFun_Qwiic_IMU_BMI330"
+    commit_sha: "7391c03678bb8c54af22a84d608ae1b57c57e6d0"
+    license: "CC-BY-SA-4.0 (Hardware) / MIT (Code)"
+    pcb_relpath: "Hardware/SparkFun_Qwiic_IMU_BMI330.kicad_pcb"
+    expected_layers: 2
+    s1_mask:
+      mode: "auto_hotspot"
+      window_mm: 8.0
+    s2_keep_locked: true
+    known_oracle_exemptions: []
+
+  - id: l2_dcdc_power
+    lesson: 2
+    name: "Smart Battery Charger (Buck Power)"
+    repo_url: "https://github.com/hasanberkdasar/smart-battery-charger"
+    commit_sha: "088423a0ccbd655d4d4182f2960aa5fbd46abeda"
+    license: "MIT"
+    pcb_relpath: "Smartbattrycharger.kicad_pcb"
+    expected_layers: 2
+    s1_mask:
+      mode: "auto_hotspot"
+      window_mm: 12.0
+    s2_keep_locked: true
+    known_oracle_exemptions: []
+
+  - id: l3_4l_mcu_qfn
+    lesson: 3
+    name: "SparkFun Thing Plus ESP32-S3"
+    repo_url: "https://github.com/sparkfun/SparkFun_Thing_Plus_ESP32-S3"
+    commit_sha: "c9fc69fc1d79e1f3e45f7f2e50d5e357b4dd9242"
+    license: "CC-BY-SA-4.0 (Hardware) / MIT (Code)"
+    pcb_relpath: "Hardware/SparkFun_Thing_Plus_ESP32-S3.kicad_pcb"
+    expected_layers: 4
+    s1_mask:
+      mode: "auto_hotspot"
+      window_mm: 10.0
+    s2_keep_locked: true
+    known_oracle_exemptions: []
+
+  - id: l4_dense_interface
+    lesson: 4
+    name: "SparkFun Particulate Matter Sensor Breakout BMV080"
+    repo_url: "https://github.com/sparkfun/SparkFun_Particulate_Matter_Sensor_Breakout_BMV080"
+    commit_sha: "9b743ece12fa7d6a445bf179f87f604dbc85621a"
+    license: "CC-BY-SA-4.0 (Hardware) / MIT (Code)"
+    pcb_relpath: "Hardware/SparkFun_BMV080.kicad_pcb"
+    expected_layers: 2
+    s1_mask:
+      mode: "auto_hotspot"
+      window_mm: 8.0
+    s2_keep_locked: true
+    known_oracle_exemptions: []
+
+  # ---------------------------------------------------------------------------
+  # Multi-layer generalisation set (Stage B4-P2 prep). Selected from GitHub repos with a
+  # verified repo-level license; HF datasets / PCBench were used as discovery only.
+  # `exempt_footprint_intrinsic_drc` moves DRC items that reference no track/via/zone
+  # (pad vs NPTH inside one connector, mounting-hole padstack, pad vs Edge.Cuts) out of
+  # the fatal count; `known_oracle_exemptions` only lists zone-vs-zone types the router
+  # never creates.
+  # ---------------------------------------------------------------------------
+  - id: l5_4l_usbc_power
+    lesson: 5
+    name: "Antmicro USB-C Power Adapter"
+    repo_url: "https://github.com/antmicro/usb-c-power-adapter"
+    commit_sha: "4d3e9e289a294f7953bf48dde6c96af8327a0611"
+    license: "Apache-2.0"
+    pcb_relpath: "usb-c-power-adapter.kicad_pcb"
+    expected_layers: 4
+    tags: [switching_power, usb_c]
+    s1_mask:
+      mode: "auto_hotspot"
+      window_mm: 10.0
+    s2_keep_locked: true
+    exempt_footprint_intrinsic_drc: true
+    known_oracle_exemptions: []
+
+  - id: l6_4l_audio_qfn
+    lesson: 6
+    name: "SparkFun Audio Player Breakout MY1690X-16S"
+    repo_url: "https://github.com/sparkfun/SparkFun_Audio_Player_Breakout_MY1690X-16S"
+    commit_sha: "49d66d63eb43105b7dbe437cc9299c637c69c61d"
+    license: "CC-BY-SA-4.0 (Hardware) / MIT (Code)"
+    pcb_relpath: "Hardware/SparkFun_Audio_Player_Breakout_MY1690X-16S.kicad_pcb"
+    expected_layers: 4
+    tags: [mcu_qfn, usb_c, audio]
+    s1_mask:
+      mode: "auto_hotspot"
+      window_mm: 8.0
+    s2_keep_locked: true
+    exempt_footprint_intrinsic_drc: true
+    known_oracle_exemptions: []
+
+  - id: l7_4l_touch_bga
+    lesson: 7
+    name: "SparkFun Red Vision Touch Display for RedBoard"
+    repo_url: "https://github.com/sparkfun/SparkFun_Red_Vision_Kit_for_RedBoard"
+    commit_sha: "6c86b9eb2ebfea38bdfdea1b9eca599980aadb75"
+    license: "CC-BY-SA-4.0 (Hardware) / MIT (Code)"
+    pcb_relpath: "Hardware/Red Vision Touch Display for RedBoard/SparkFun_Red_Vision_Touch_Display_for_RedBoard.kicad_pcb"
+    expected_layers: 4
+    tags: [bga_lga, dense_connector, display]
+    s1_mask:
+      mode: "auto_hotspot"
+      window_mm: 8.0
+    s2_keep_locked: true
+    known_oracle_exemptions: []
+
+  - id: l8_4l_cam_hm01b0
+    lesson: 8
+    name: "SparkFun Camera Board HM01B0"
+    repo_url: "https://github.com/sparkfun/SparkFun_Red_Vision_Kit_for_RedBoard"
+    commit_sha: "6c86b9eb2ebfea38bdfdea1b9eca599980aadb75"
+    license: "CC-BY-SA-4.0 (Hardware) / MIT (Code)"
+    pcb_relpath: "Hardware/Camera Board - HM01B0/SparkFun_Camera_Board_HM01B0.kicad_pcb"
+    expected_layers: 4
+    tags: [camera_sensor, dense_connector]
+    s1_mask:
+      mode: "auto_hotspot"
+      window_mm: 8.0
+    s2_keep_locked: true
+    known_oracle_exemptions: []
+
+  - id: l9_4l_imu_usbc
+    lesson: 9
+    name: "SparkFun IM19 IMU Breakout"
+    repo_url: "https://github.com/sparkfun/SparkFun_IM19_IMU_Breakout"
+    commit_sha: "737e839d56eea008e9384671d627ffc37a429b53"
+    license: "CC-BY-SA-4.0 (Hardware) / MIT (Code)"
+    pcb_relpath: "Hardware/SparkFun_IM19_IMU_Breakout.kicad_pcb"
+    expected_layers: 4
+    tags: [mcu_qfn, usb_c, imu]
+    s1_mask:
+      mode: "auto_hotspot"
+      window_mm: 8.0
+    s2_keep_locked: true
+    known_oracle_exemptions: []
+
+  - id: l10_4l_gnss_m8q
+    lesson: 10
+    name: "SparkFun Qwiic GNSS SAM-M8Q"
+    repo_url: "https://github.com/sparkfun/SparkFun_Qwiic_GNSS_SAM-M8Q"
+    commit_sha: "4c45d55c12864c7c771554039bac3d1ebb3cde6d"
+    license: "CC-BY-SA-4.0 (Hardware) / MIT (Code)"
+    pcb_relpath: "Hardware/SparkFun_Qwiic_GNSS_SAM-M8Q.kicad_pcb"
+    expected_layers: 4
+    tags: [gnss_rf, i2c, power]
+    s1_mask:
+      mode: "auto_hotspot"
+      window_mm: 8.0
+    s2_keep_locked: true
+    exempt_footprint_intrinsic_drc: true
+    known_oracle_exemptions: []
+
+  - id: l11_4l_stepper_qfn
+    lesson: 11
+    name: "SparkFun Stepper Motor Breakout TC78H670FTG"
+    repo_url: "https://github.com/sparkfun/SparkFun_Stepper_Motor_Breakout_TC78H670FTG"
+    commit_sha: "587d14fab8a6ee2b3d85b6370ba245532eacd424"
+    license: "CC-BY-SA-4.0 (Hardware) / MIT (Code)"
+    pcb_relpath: "Hardware/SparkFun_Stepper_Motor_Breakout_TC78H670FTG.kicad_pcb"
+    expected_layers: 4
+    tags: [motor_driver, qfn_power]
+    s1_mask:
+      mode: "auto_hotspot"
+      window_mm: 8.0
+    s2_keep_locked: true
+    known_oracle_exemptions: [zones_intersect]
+
+  # ---------------------------------------------------------------------------
+  # 6L & Large-Board Scalability Corpus (`queue: large`)
+  # ---------------------------------------------------------------------------
+  - id: l12_6l_lpddr4_testbed
+    lesson: 12
+    queue: large
+    name: "Antmicro LPDDR4 Testbed"
+    repo_url: "https://github.com/antmicro/lpddr4-testbed"
+    commit_sha: "93e67cfc3f267443d9b637073688457e8f5c1f91"
+    license: "Apache-2.0"
+    pcb_relpath: "lpddr4-testbed.kicad_pcb"
+    expected_layers: 6
+    tags: [6l, lpddr4, bga_dense]
+    s1_mask:
+      mode: "auto_hotspot"
+      window_mm: 10.0
+    s2_keep_locked: true
+    known_oracle_exemptions: [zones_intersect]
+
+  - id: l13_6l_xrp_controller
+    lesson: 13
+    queue: large
+    name: "SparkFun XRP Controller"
+    repo_url: "https://github.com/sparkfun/SparkFun_XRP_Controller"
+    commit_sha: "86c4cd7fbc40c49308ec9d28007809906f18eec3"
+    license: "CC-BY-SA-4.0 (Hardware) / MIT (Code)"
+    pcb_relpath: "Hardware/SparkFun_XRP_Controller.kicad_pcb"
+    expected_layers: 6
+    tags: [6l, mcu_qfn, motor_driver, usb_c]
+    s1_mask:
+      mode: "auto_hotspot"
+      window_mm: 10.0
+    s2_keep_locked: true
+    known_oracle_exemptions: []
+
+  - id: l14_4l_pico_ice
+    lesson: 14
+    queue: large
+    name: "tinyVision.ai pico-ice (Rev3)"
+    repo_url: "https://github.com/tinyvision-ai-inc/pico-ice"
+    commit_sha: "00e13360969d01fbb9663e4ea17f723c1a8e8400"
+    license: "MIT"
+    pcb_relpath: "Board/Rev3/pico-ice.kicad_pcb"
+    expected_layers: 4
+    tags: [4l, fpga_qfn, rp2040, large]
+    s1_mask:
+      mode: "auto_hotspot"
+      window_mm: 10.0
+    s2_keep_locked: true
+    known_oracle_exemptions: []
