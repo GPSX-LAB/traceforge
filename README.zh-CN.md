@@ -1,4 +1,4 @@
-# TraceForge
+# <img src="./docs/assets/logo-spider.svg" width="36" height="36" align="absmiddle" alt="TraceForge Logo" /> TraceForge
 
 [English](./README.md) · [Open-Core 架构](#open-core-架构) · [布线与 DRC 闭环](#确定性布线与差分-drc-闭环) · [14 块开源板语料](#14-块开源-kicad-基准语料库) · [快速开始](#快速开始) · [目录结构](#目录结构) · [开源边界](#开源许可与边界)
 

@@ -1,4 +1,4 @@
-# TraceForge
+# <img src="./docs/assets/logo-spider.svg" width="36" height="36" align="absmiddle" alt="TraceForge Logo" /> TraceForge
 
 [中文](./README.zh-CN.md) · [Architecture](#open-core-architecture) · [Pipeline](#deterministic-routing--differential-drc-loop) · [14-Board Corpus](#14-board-open-source-kicad-benchmark-corpus) · [Quick Start](#quick-start) · [Layout](#repository-layout) · [License](#license--open-core-boundary)
 
