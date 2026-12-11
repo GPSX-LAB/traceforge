@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1040" height="580" viewBox="0 0 1040 580" role="img" aria-labelledby="svg-title">
-<title id="svg-title">TraceForge Open-Core Architecture — JSON IR v1 Contract Boundary</title>
+<title id="svg-title">TraceForge Architecture — JSON IR v1 Contract Boundary</title>
 <defs>
   <clipPath id="tf-arch-clip"><rect x="0" y="0" width="1040" height="580" rx="16"/></clipPath>
   <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
@@ -19,8 +19,8 @@
   <rect x="0" y="0" width="1040" height="580" rx="16" fill="#f4f7fb" stroke="#c8dcf7" stroke-width="1.5"/>
   <rect x="0" y="0" width="1040" height="64" fill="#102d5d"/>
   <rect x="20" y="20" width="8" height="24" rx="4" fill="#38bdf8"/>
-  <text x="40" y="31" font-size="18" font-weight="700" fill="#ffffff">TraceForge Open-Core Architecture — JSON IR v1 Contract Boundary</text>
-  <text x="40" y="49" font-size="12" fill="#bfdbfe">MIT-licensed KiCad 10 adapter &amp; benchmark corpus decoupled from the compiled Rust router-cli core</text>
+  <text x="40" y="31" font-size="18" font-weight="700" fill="#ffffff">TraceForge Architecture — JSON IR v1 Contract Boundary</text>
+  <text x="40" y="49" font-size="12" fill="#bfdbfe">MIT-licensed KiCad 10 adapter &amp; benchmark corpus decoupled from the native router-cli engine</text>
   <text x="24" y="86" font-size="13" font-weight="700" fill="#1e293b">Open-Source Layer (This Repository · MIT License)</text>
   <rect x="24" y="96" width="320" height="152" rx="12" fill="#ffffff" stroke="#ccdbef" stroke-width="1.5"/>
   <rect x="24" y="96" width="320" height="6" rx="3" fill="#2563eb"/>
@@ -73,18 +73,18 @@
   <line x1="680" y1="424" x2="680" y2="398" stroke="#0f766e" stroke-width="2" marker-end="url(#arr-teal)"/>
   <rect x="24" y="426" width="992" height="134" rx="12" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
   <rect x="24" y="426" width="992" height="6" rx="3" fill="#b45309"/>
-  <text x="44" y="456" font-size="15" font-weight="700" fill="#ffffff">Closed-Source Core Binary (router-cli stripped native executable)</text>
+  <text x="44" y="456" font-size="15" font-weight="700" fill="#ffffff">Native Engine Layer (router-cli Precompiled Binary)</text>
   <rect x="44" y="474" width="468" height="32" rx="6" fill="#1e293b" stroke="#334155"/>
   <circle cx="60" cy="490" r="3.5" fill="#f59e0b"/>
-  <text x="72" y="494" font-size="11.5" fill="#e2e8f0">Multi-resolution 3D grid PathFinder negotiation</text>
+  <text x="72" y="494" font-size="11.5" fill="#e2e8f0">Deterministic PCB auto-routing (route)</text>
   <rect x="528" y="474" width="468" height="32" rx="6" fill="#1e293b" stroke="#334155"/>
   <circle cx="544" cy="490" r="3.5" fill="#f59e0b"/>
-  <text x="556" y="494" font-size="11.5" fill="#e2e8f0">rstar continuous DRC kernel (verify-drc)</text>
+  <text x="556" y="494" font-size="11.5" fill="#e2e8f0">Fast geometry DRC verification (verify-drc)</text>
   <rect x="44" y="514" width="468" height="32" rx="6" fill="#1e293b" stroke="#334155"/>
   <circle cx="60" cy="530" r="3.5" fill="#f59e0b"/>
-  <text x="72" y="534" font-size="11.5" fill="#e2e8f0">Staged bus-aware routing &amp; plane protection</text>
+  <text x="72" y="534" font-size="11.5" fill="#e2e8f0">Reference &amp; power plane rule protection</text>
   <rect x="528" y="514" width="468" height="32" rx="6" fill="#1e293b" stroke="#334155"/>
   <circle cx="544" cy="530" r="3.5" fill="#f59e0b"/>
-  <text x="556" y="534" font-size="11.5" fill="#e2e8f0">Octilinear gloss &amp; blocking passive micro-eco</text>
+  <text x="556" y="534" font-size="11.5" fill="#e2e8f0">Trace cleanup &amp; layout diagnostics</text>
 </g>
 </svg>

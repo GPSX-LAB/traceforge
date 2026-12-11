@@ -1,6 +1,6 @@
 # <img src="./docs/assets/logo-spider.svg" width="44" height="44" align="absmiddle" alt="TraceForge Logo" /> TraceForge
 
-[English](./README.md) · [Open-Core 架构](#open-core-架构) · [布线与 DRC 闭环](#确定性布线与差分-drc-闭环) · [14 块开源板语料](#14-块开源-kicad-基准语料库) · [快速开始](#快速开始) · [目录结构](#目录结构) · [开源边界](#开源许可与边界)
+[English](./README.md) · [分层架构](#分层架构) · [布线与 DRC 闭环](#确定性布线与差分-drc-闭环) · [14 块开源板语料](#14-块开源-kicad-基准语料库) · [快速开始](#快速开始) · [工具链生态](#gpsx-lab-开源硬件工具链) · [开源协议](#开源协议)
 
 ![TraceForge — KiCad 10 PCB 自动布线适配层与开源基准套件](./docs/assets/traceforge-banner-zh.svg)
 
@@ -8,7 +8,7 @@
   <a href="https://www.kicad.org/"><img alt="KiCad 10" src="https://img.shields.io/badge/KiCad-10%20pcbnew-374151?style=for-the-badge&logo=kicad&logoColor=white&labelColor=111827"></a>
   <a href="./docs/IR_V1_SPEC.md"><img alt="JSON IR v1.0" src="https://img.shields.io/badge/JSON%20IR-v1.0-374151?style=for-the-badge&labelColor=111827"></a>
   <a href="./benchmarks/oss_corpus/corpus_manifest.yaml"><img alt="OSS Corpus" src="https://img.shields.io/badge/OSS%20Corpus-14%20Boards-374151?style=for-the-badge&labelColor=111827"></a>
-  <a href="./LICENSE"><img alt="Open-Core MIT" src="https://img.shields.io/badge/Adapter%20%26%20Bench-MIT-374151?style=for-the-badge&labelColor=111827"></a>
+  <a href="./LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/License-MIT-374151?style=for-the-badge&labelColor=111827"></a>
   <a href="https://gpsx.io"><img alt="GPSX LAB" src="https://img.shields.io/badge/GPSX%20LAB-gpsx.io-2563eb?style=for-the-badge&labelColor=111827"></a>
 </p>
 
@@ -21,14 +21,14 @@
 
 ---
 
-## Open-Core 架构
+## 分层架构
 
-![TraceForge Open-Core 架构 — 版本化 JSON IR v1 契约边界](./docs/assets/traceforge-architecture-zh.svg)
+![TraceForge 分层架构 — 版本化 JSON IR v1 契约边界](./docs/assets/traceforge-architecture-zh.svg)
 
-TraceForge 采用清晰的 **Open-Core** 分层设计：
+TraceForge 通过版本化 `JSON IR v1.0` 契约将开源 KiCad 10 适配层与基准工具（`MIT`，本仓库）和原生 `router-cli` 引擎二进制清晰解耦：
 
-- **开源部分（本仓库 · `MIT`）**：`adapters/kicad-python/`（`router_bridge.py`、`staged_board.py`、`silkscreen_solver.py`、`test_m5_framework.py`）、`benchmarks/`（14 块开源 KiCad 板语料、`diff_drc_harness.py`、`multi_run_eval.py`、`analyze_failure_pareto.py`）、`docs/IR_V1_SPEC.md` 及 `scripts/install_router_cli.py`。
-- **闭源核心二进制（`router-cli`）**：多分辨率 3D 网格 PathFinder 协商、`rstar` 连续几何 DRC 内核（`verify-drc`）、分阶段总线对齐布线、`reference_plane` / `split_power_plane` 保护、八向 `gloss` 平滑与 `micro-eco`。
+- **开源适配与基准层（本仓库 · `MIT`）**：`adapters/kicad-python/`（`router_bridge.py`、`staged_board.py`、`silkscreen_solver.py`、`test_m5_framework.py`）、`benchmarks/`（14 块开源 KiCad 板语料、`diff_drc_harness.py`、`multi_run_eval.py`、`analyze_failure_pareto.py`）、`docs/IR_V1_SPEC.md` 及 `scripts/install_router_cli.py`。
+- **预编译引擎二进制（`router-cli`）**：通过 `scripts/install_router_cli.py` 单独获取，基于 `JSON IR v1.0` 契约提供确定性自动布线、几何 DRC 校验（`verify-drc`）、参考平面规则守护、走线整理与布局诊断能力。
 
 ---
 
@@ -121,7 +121,15 @@ traceforge/
     └── install_router_cli.py  # 跨平台 SHA-256 校验二进制安装器
 ```
 
-## 开源许可与边界
+## GPSX LAB 开源硬件工具链
+
+| 项目 | 定位与分工 | 核心能力 | 开源协议 |
+| :--- | :--- | :--- | :---: |
+| **[OhMyHardware](https://github.com/GPSX-LAB/ohmyhardware)** | 硬件概念定义与外观对齐 | 单一 `ProductSpec` JSON 联动 3D 外壳、手绘草图、PCB 空间干涉校验、屏幕 UX 模拟与离线 HTML 规格书。 | `MIT` |
+| **TraceForge** *（本仓库）* | KiCad 10 布线适配与差分 DRC | 确定性 `pcbnew` 桥接、`JSON IR v1.0` 契约、`/tmp` 三件套安全暂存、丝印求解器与 `router-cli` 安装器。 | `MIT` |
+| **[Open PCB Routing Benchmarks](https://github.com/GPSX-LAB/open-pcb-routing-benchmarks)** | 中立 14 板布线公平基准 | 路由无关 KiCad 10 官方 DRC + `99 mm` 金丝雀裁判、`S1`/`S2` 考题、人类原板基线与通用选手接口。 | `MIT` |
+
+## 开源协议
 
 - 本仓库内全部 Python 适配层代码、基准脚本、板卡清单与规范文档均基于 **[MIT License](./LICENSE)** 开源 — Copyright (c) 2026 [GPSX LAB LLC](https://gpsx.io)。
-- 预编译的 `router-cli` / `traceforge` 核心布线引擎二进制以闭源原生可执行文件形式单独分发。
+- 预编译的 `router-cli` / `traceforge` 引擎发布包按其各自发布条款单独提供。

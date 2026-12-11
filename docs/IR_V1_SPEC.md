@@ -8,7 +8,7 @@ All coordinates and dimensions are in **millimeters (`mm`)** using a right-hande
 
 ## 1. Input Document: `BoardIr`
 
-Top-level JSON object accepted by `router-cli route`, `router-cli verify`, `router-cli verify-drc`, `router-cli diagnose`, `router-cli gloss`, `router-cli micro-eco`, and `router-cli probe-frontier`:
+Top-level JSON object accepted by `router-cli route`, `router-cli verify`, `router-cli verify-drc`, and `router-cli diagnose` (along with optional extended engine subcommands):
 
 | Field | Type | Required | Description |
 | :--- | :--- | :---: | :--- |
@@ -50,7 +50,7 @@ Emitted by `router-cli route` and consumed by `adapters/kicad-python/router_brid
 | `committed_vias` | `ViaIr[]` | Newly placed vias. |
 | `ripped_track_uuids` | `string[]` | Existing unlocked track UUIDs removed during negotiation/optimization. |
 | `ripped_via_uuids` | `string[]` | Existing unlocked via UUIDs removed during optimization. |
-| `moved_footprints` | `FootprintPoseUpdateIr[]` | Footprint pose updates when `--enable-micro-eco` moves blocking passives. |
+| `moved_footprints` | `FootprintPoseUpdateIr[]` | Optional footprint pose updates returned by the engine. |
 | `metrics` | `RouteMetrics` | `iterations`, `elapsed_ms`, `routed`, `unrouted`, `peak_overuse`, `total_vias`, `total_wirelength_mm`, `clash_checks_passed`, `bus_groups_count`, `bus_parallel_ratio`, `shove_vias_saved`, `split_evacuated_tracks`. |
 | `diagnostics` | `DiagnosticsReport` | Detour issues, decoupling loop issues, congestion hotspots, and summary metrics. |
-| `stage_audits` | `StageAuditRecord[]` | Per-stage routing audit trail (`T0`–`T4F`) when `--staged` is enabled. |
+| `stage_audits` | `StageAuditRecord[]` | Optional per-stage routing audit records when `--staged` is enabled. |

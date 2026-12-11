@@ -79,7 +79,7 @@
     <rect x="44" y="52" width="8" height="44" rx="4" fill="#38bdf8"/>
     <text x="68" y="84" font-size="34" font-weight="700" fill="#ffffff" letter-spacing="-0.4">TraceForge</text>
     <text x="68" y="122" font-size="16" fill="#dbeafe">Deterministic KiCad 10 PCB auto-routing adapter, JSON IR v1.0 spec &amp; DRC suite</text>
-    <text x="68" y="148" font-size="13.5" fill="#93c5fd">Safe /tmp triplet staging · Differential DRC oracle · Precompiled Rust core wrapper</text>
+    <text x="68" y="148" font-size="13.5" fill="#93c5fd">Safe /tmp triplet staging · Differential DRC oracle · Native router-cli engine</text>
 
     <!-- Metric Pills -->
     <g font-size="13.5" font-weight="600">
@@ -93,7 +93,7 @@
       <text x="474" y="206" text-anchor="middle" fill="#d1fae5">14 OSS Boards</text>
 
       <rect x="566" y="182" width="172" height="38" rx="19" fill="#1e3a6d" stroke="#93c5fd" stroke-opacity="0.45"/>
-      <text x="652" y="206" text-anchor="middle" fill="#e2e8f0">Open-Core · MIT</text>
+      <text x="652" y="206" text-anchor="middle" fill="#e2e8f0">MIT · KiCad 10</text>
     </g>
 
     <text x="68" y="250" font-size="12" fill="#94a3b8">GPSX LAB LLC · https://github.com/GPSX-LAB/traceforge</text>

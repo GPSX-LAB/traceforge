@@ -79,7 +79,7 @@
     <rect x="44" y="52" width="8" height="44" rx="4" fill="#38bdf8"/>
     <text x="68" y="84" font-size="34" font-weight="700" fill="#ffffff" letter-spacing="-0.4">TraceForge</text>
     <text x="68" y="122" font-size="16" fill="#dbeafe">确定性 KiCad 10 PCB 自动布线适配层、JSON IR v1.0 契约与差分 DRC 套件</text>
-    <text x="68" y="148" font-size="13.5" fill="#93c5fd">/tmp 三件套安全暂存 · 差分 DRC 裁判对拍 · 预编译 Rust 布线内核分发</text>
+    <text x="68" y="148" font-size="13.5" fill="#93c5fd">/tmp 三件套安全暂存 · 差分 DRC 裁判对拍 · 原生 router-cli 引擎适配</text>
 
     <!-- Metric Pills -->
     <g font-size="13.5" font-weight="600">
@@ -93,7 +93,7 @@
       <text x="462" y="206" text-anchor="middle" fill="#d1fae5">14 块开源板</text>
 
       <rect x="550" y="182" width="172" height="38" rx="19" fill="#1e3a6d" stroke="#93c5fd" stroke-opacity="0.45"/>
-      <text x="636" y="206" text-anchor="middle" fill="#e2e8f0">Open-Core · MIT</text>
+      <text x="636" y="206" text-anchor="middle" fill="#e2e8f0">MIT · KiCad 10</text>
     </g>
 
     <text x="68" y="250" font-size="12" fill="#94a3b8">GPSX LAB LLC · https://github.com/GPSX-LAB/traceforge</text>

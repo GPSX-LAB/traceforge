@@ -65,12 +65,12 @@
   <text x="652" y="337" font-size="10.5" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="700" text-anchor="end" fill="#0f172a">0 条信号走线</text>
   <rect x="700" y="84" width="316" height="284" rx="12" fill="#ffffff" stroke="#ccdbef" stroke-width="1.5"/>
   <rect x="700" y="84" width="316" height="6" rx="3" fill="#b45309"/>
-  <text x="716" y="114" font-size="15" font-weight="700" fill="#102d5d">7 条 CLI 子命令与评估框架</text>
+  <text x="716" y="114" font-size="15" font-weight="700" fill="#102d5d">CLI 接口与评估框架</text>
   <text x="716" y="132" font-size="11.5" fill="#475569">IR v1 接口与 S1/S2 评分体系</text>
   <rect x="716" y="148" width="284" height="34" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
   <rect x="716" y="148" width="4" height="34" rx="2" fill="#b45309"/>
   <text x="728" y="169" font-size="11.5" font-weight="600" fill="#334155">核心求解</text>
-  <text x="990" y="169" font-size="10.5" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="700" text-anchor="end" fill="#0f172a">route · gloss · micro-eco</text>
+  <text x="990" y="169" font-size="10.5" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="700" text-anchor="end" fill="#0f172a">route · cleanup · staged</text>
   <rect x="716" y="190" width="284" height="34" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
   <rect x="716" y="190" width="4" height="34" rx="2" fill="#0f766e"/>
   <text x="728" y="211" font-size="11.5" font-weight="600" fill="#334155">校验诊断</text>
