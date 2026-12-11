@@ -2,7 +2,7 @@
 
 [中文](./README.zh-CN.md) · [What It Is](#what-it-is) · [Why Use It](#why-use-it) · [What It Can Do](#what-it-can-do) · [What Is Working Today](#what-is-working-today) · [Quick Start](#quick-start) · [Ecosystem](#gpsx-lab-hardware-and-eda-ecosystem)
 
-![TraceForge KiCad 10 PCB Routing Bridge and Benchmark Suite](./docs/assets/traceforge-banner.svg)
+![TraceForge KiCad 10 PCB Auto-Router and Benchmark Suite](./docs/assets/traceforge-banner.svg)
 
 <p align="center">
   <a href="https://www.kicad.org/"><img alt="KiCad 10" src="https://img.shields.io/badge/KiCad-10%20pcbnew-374151?style=for-the-badge&logo=kicad&logoColor=white&labelColor=111827"></a>
@@ -14,25 +14,23 @@
 
 ## What It Is
 
-**TraceForge** is a KiCad 10 PCB routing bridge and verification toolkit from **[GPSX LAB LLC](https://gpsx.io)**. It exports a KiCad board into a versioned JSON file (`JSON IR v1.0`), sends that file to a routing binary (`router-cli`), writes routed traces and vias back into `.kicad_pcb`, and verifies the board against KiCad's official DRC (`kicad-cli pcb drc`).
+**TraceForge** is a deterministic PCB auto-router for KiCad 10 by **[GPSX LAB LLC](https://gpsx.io)**. Give it a KiCad board, and it routes tracks and vias automatically and verifies the output against KiCad's official DRC (`kicad-cli pcb drc`).
 
 ---
 
 ## Why Use It
 
-Custom KiCad routing scripts often break in three practical ways:
+Auto-routing a KiCad board often runs into three practical snags:
 
-- **Silent rule drift**: Copying only `.kicad_pcb` into `/tmp` causes KiCad to fall back to default clearances, hiding shorts or splitting copper pours.
-- **Unrepeatable runs**: Randomness inside a router makes layout debugging hard when the same inputs produce different traces every run.
-- **Mismatched DRC checks**: A router that claims `0 violations` internally can still fail `kicad-cli pcb drc` when it reaches manufacturing prep.
-
-TraceForge prevents rule drift by staging `.kicad_pcb`, `.kicad_pro`, and `.kicad_dru` together (`staged_board.py`). It keeps runs reproducible when `perturb_seed` is unset, and cross-checks solver DRC output directly against `kicad-cli`.
+- **Java and DSN/SES roundtrip friction**: Traditional tools like FreeRouting require Java plus Specctra DSN/SES export and import steps, which can drop rule nuances. TraceForge connects directly to KiCad 10 via `pcbnew` and `router-cli` with no Java runtime or DSN/SES conversion.
+- **Silent rule drift**: Copying only `.kicad_pcb` into `/tmp` causes KiCad to fall back to default clearances, hiding shorts or splitting copper pours. TraceForge stages `.kicad_pcb`, `.kicad_pro`, and `.kicad_dru` together (`staged_board.py`).
+- **Unrepeatable runs and DRC surprises**: Randomness inside a router makes debugging hard, and an internal check can still fail `kicad-cli pcb drc`. TraceForge keeps runs deterministic when `perturb_seed` is unset and cross-checks results directly against `kicad-cli`.
 
 ---
 
 ## What It Can Do
 
-- **Bridge KiCad 10 and External Routers**: Export board geometry, nets, rules, and zones to [`docs/IR_V1_SPEC.md`](./docs/IR_V1_SPEC.md), then apply routed traces and vias back into `pcbnew`.
+- **Route KiCad 10 Boards Automatically**: Read pads, nets, rules, and zones from `pcbnew`, run automated routing via `router-cli`, and write routed tracks and vias back into `.kicad_pcb`.
 - **Stage Temp Boards Safely**: Copy the board file triplet (`.kicad_pcb`, `.kicad_pro`, `.kicad_dru`) together before zone refills or DRC checks.
 - **Fix Silkscreen Overlaps**: Reposition reference designators clear of pads and board edges with `silkscreen_solver.py`.
 - **Cross-Check Official KiCad DRC**: Compare `router-cli verify-drc` item-by-item against `kicad-cli pcb drc` using `diff_drc_harness.py`.
@@ -50,7 +48,7 @@ All items below are verified directly inside this repository:
 - **14-Board Open Corpus Manifest**: Exact commit SHAs pinned for 3 two-layer, 9 four-layer, and 2 six-layer KiCad boards in [`benchmarks/oss_corpus/corpus_manifest.yaml`](./benchmarks/oss_corpus/corpus_manifest.yaml).
 - **Benchmark and Multi-Seed Tooling**: Ready-to-run scripts for `S1`/`S2` scoring (`oss_scorecard.py`), differential DRC (`diff_drc_harness.py`), multi-seed perturbation runs (`multi_run_eval.py`), and failure breakdown (`analyze_failure_pareto.py`).
 
-> **Scope Note**: This repository contains the MIT-licensed KiCad adapter, `JSON IR v1.0` specification, benchmark scripts, and binary installer. To route boards end-to-end, install `router-cli` via `scripts/install_router_cli.py` or set `TRACEFORGE_BIN`. For neutral router-vs-router scores and hidden-ground PCB comparison images across all 14 boards, see **[Open PCB Routing Benchmarks](https://github.com/GPSX-LAB/open-pcb-routing-benchmarks)**.
+> **Scope Note**: This repository contains the MIT-licensed KiCad adapter, `JSON IR v1.0` specification, benchmark scripts, and `router-cli` installer. Install `router-cli` via `scripts/install_router_cli.py` or set `TRACEFORGE_BIN` to run full PCB auto-routing end-to-end. For neutral router-vs-router scores and hidden-ground PCB comparison images across all 14 boards, see **[Open PCB Routing Benchmarks](https://github.com/GPSX-LAB/open-pcb-routing-benchmarks)**.`
 
 ---
 
@@ -152,7 +150,7 @@ traceforge/
 | Project | Role | What It Solves | License |
 | :--- | :--- | :--- | :---: |
 | **[OhMyHardware](https://github.com/GPSX-LAB/ohmyhardware)** | Early Product Spec Alignment | Syncs 3D enclosures, 2D engineering sketches, PCB clearance checks, screen states, and offline HTML spec exports from one `ProductSpec` JSON file. | `MIT` |
-| **TraceForge** *(this repository)* | KiCad 10 Routing Bridge | Exports boards to `JSON IR v1.0`, stages rules safely in `/tmp`, writes routes back into KiCad, and cross-checks against `kicad-cli` DRC. | `MIT` |
+| **TraceForge** *(this repository)* | KiCad 10 PCB Auto-Router | Routes KiCad 10 boards without Java or DSN/SES roundtrips, stages rules safely in `/tmp`, cleans silkscreen, and verifies against `kicad-cli` DRC. | `MIT` |
 | **[Open PCB Routing Benchmarks](https://github.com/GPSX-LAB/open-pcb-routing-benchmarks)** | 14-Board Fair Benchmark | Grades any PCB router on 14 real open-source KiCad boards (2L/4L/6L) using KiCad 10 official DRC, `99 mm` canary checks, and `S1`/`S2` tasks. | `MIT` |
 
 ## License

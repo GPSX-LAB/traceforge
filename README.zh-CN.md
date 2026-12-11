@@ -2,7 +2,7 @@
 
 [English](./README.md) · [项目是什么](#项目是什么) · [有什么用](#有什么用) · [能实现什么](#能实现什么) · [目前实现了什么](#目前实现了什么) · [快速开始](#快速开始) · [工具链生态](#gpsx-lab-开源硬件工具链)
 
-![TraceForge KiCad 10 PCB 自动布线桥接与基准套件](./docs/assets/traceforge-banner-zh.svg)
+![TraceForge KiCad 10 PCB 自动布线器与基准套件](./docs/assets/traceforge-banner-zh.svg)
 
 <p align="center">
   <a href="https://www.kicad.org/"><img alt="KiCad 10" src="https://img.shields.io/badge/KiCad-10%20pcbnew-374151?style=for-the-badge&logo=kicad&logoColor=white&labelColor=111827"></a>
@@ -14,25 +14,23 @@
 
 ## 项目是什么
 
-**TraceForge** 是 **[GPSX LAB LLC](https://gpsx.io)** 开源的 KiCad 10 PCB 自动布线桥接与验证工具集。它把 KiCad 电路板转成标准 JSON 文件（`JSON IR v1.0`）交给布线引擎，再把布好的走线和过孔写回 `.kicad_pcb`，最后用官方 `kicad-cli pcb drc` 逐项核对结果。
+**TraceForge** 是 **[GPSX LAB LLC](https://gpsx.io)** 开源的 KiCad 10 PCB 自动布线器。把 KiCad 电路板交给它，它会自动完成走线与过孔布通，并用官方 `kicad-cli pcb drc` 核对结果。
 
 ---
 
 ## 有什么用
 
-自己写脚本把 KiCad 电路板送进自动布线器时，常见三个坑：
+用传统自动布线器跑 KiCad 工程时，常见三个问题：
 
-- **规则悄悄失效**：只把 `.kicad_pcb` 复制到 `/tmp` 跑测试时，KiCad 会回退到默认线距，导致铜皮被误切或报出假短路。
-- **结果不可复现**：同一块板子跑两次布线结果不一样，排查问题时很难定位。
-- **内部检查和 KiCad 不一致**：布线器自己报“零错误”，导回 KiCad 却过不了官方 DRC。
-
-TraceForge 把 `.kicad_pcb`、`.kicad_pro`、`.kicad_dru` 三件套一起暂存到 `/tmp`（`staged_board.py`），避免规则丢失。在未设随机扰动种子时保持输入输出一致，并用官方 `kicad-cli` 逐项对照复核。
+- **依赖 Java 与 DSN/SES 来回转换**：FreeRouting 等传统工具需要先装 Java，再通过 Specctra DSN/SES 导出导入，容易丢失规则细节。TraceForge 直接对接 KiCad 10 `pcbnew` 与 `router-cli`，无需 Java，也不用格式中转。
+- **规则悄悄失效**：只把 `.kicad_pcb` 复制到 `/tmp` 跑测试时，KiCad 会回退到默认线距，导致铜皮被误切或报出假短路。TraceForge 把 `.kicad_pcb`、`.kicad_pro`、`.kicad_dru` 三件套一起暂存（`staged_board.py`），锁住原板设计规则。
+- **结果不可复现、DRC 对不上**：同板重跑结果漂移会增加排查难度，内部自检过关也不代表能过官方检查。TraceForge 在未设随机种子时保持确定性输出，并用官方 `kicad-cli` 逐项复核。
 
 ---
 
 ## 能实现什么
 
-- **导出并写回 KiCad 10 工程**：通过 `pcbnew` 把焊盘、网络、板框、规则和铺铜区导出为 [`docs/IR_V1_SPEC.md`](./docs/IR_V1_SPEC.md) 格式，并将布线结果写回原板。
+- **直接对 KiCad 10 自动布线**：从 `pcbnew` 读取焊盘、网络、板框、规则与铺铜区，调用 `router-cli` 完成走线与过孔布局并写回 `.kicad_pcb`。
 - **安全暂存防规则回退**：跑重铺铜皮或 DRC 前自动成套复制工程三件套文件。
 - **自动避让丝印位置**：使用 `silkscreen_solver.py` 调整元器件位号丝印，避开焊盘和板边。
 - **对照官方 DRC 查错**：通过 `diff_drc_harness.py` 把 `router-cli verify-drc` 和 `kicad-cli pcb drc` 逐条比对。
@@ -50,7 +48,7 @@ TraceForge 把 `.kicad_pcb`、`.kicad_pro`、`.kicad_dru` 三件套一起暂存�
 - **14 块开源板卡清单**：已在 [`benchmarks/oss_corpus/corpus_manifest.yaml`](./benchmarks/oss_corpus/corpus_manifest.yaml) 锁定 3 块 2 层板、9 块 4 层板与 2 块 6 层板的 Git Commit SHA。
 - **评测与失败分析脚本**：提供 `S1`/`S2` 评分（`oss_scorecard.py`）、差分 DRC（`diff_drc_harness.py`）、多种子测试（`multi_run_eval.py`）和失败统计（`analyze_failure_pareto.py`）。
 
-> **使用边界**：本仓库开源 MIT 协议的 KiCad 适配层、`JSON IR v1.0` 规范、评测脚本与二进制安装器。若需执行自动布线，请先通过 `scripts/install_router_cli.py` 安装 `router-cli` 或指定环境变量 `TRACEFORGE_BIN`。14 块板子的原板实测基线与隐铜对比图，请见 **[Open PCB Routing Benchmarks](https://github.com/GPSX-LAB/open-pcb-routing-benchmarks)**。
+> **使用边界**：本仓库开源 MIT 协议的 KiCad 集成层、`JSON IR v1.0` 规范、评测脚本与 `router-cli` 安装器；通过 `scripts/install_router_cli.py` 装好 `router-cli`（或指定 `TRACEFORGE_BIN`）即可执行完整自动布线。14 块板子的原板实测基线与隐铜对比图，请见 **[Open PCB Routing Benchmarks](https://github.com/GPSX-LAB/open-pcb-routing-benchmarks)**。
 
 ---
 
@@ -152,7 +150,7 @@ traceforge/
 | 项目 | 定位 | 解决什么问题 | 协议 |
 | :--- | :--- | :--- | :---: |
 | **[OhMyHardware](https://github.com/GPSX-LAB/ohmyhardware)** | 硬件前期方案对齐 | 改一次 `ProductSpec` JSON，同步更新 3D 外壳、工程草图、PCB 空间检查与屏幕预览，并导出单文件离线 HTML 规格书。 | `MIT` |
-| **TraceForge** *（本仓库）* | KiCad 10 布线桥接与核验 | 把 KiCad 电路板转成 `JSON IR v1.0`，安全暂存规则后写入布线结果，并用 `kicad-cli` DRC 逐项核对。 | `MIT` |
+| **TraceForge** *（本仓库）* | KiCad 10 PCB 自动布线器 | 直接读写 KiCad 10 完成自动布线，不依赖 Java 或 DSN/SES 中转，安全暂存规则并用 `kicad-cli` DRC 逐项核对。 | `MIT` |
 | **[Open PCB Routing Benchmarks](https://github.com/GPSX-LAB/open-pcb-routing-benchmarks)** | 14 板中立布线评测 | 用 14 块真实开源 KiCad 板（2/4/6 层）和 KiCad 10 官方 DRC 给各类布线器公平打分，含 `99 mm` 金丝雀防作弊检查与 `S1`/`S2` 任务。 | `MIT` |
 
 ## 开源协议
