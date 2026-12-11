@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="tf-banner-zh-title">
-  <title id="tf-banner-zh-title">TraceForge — 确定性 KiCad 10 PCB 自动布线适配层与差分 DRC 套件</title>
+  <title id="tf-banner-zh-title">TraceForge：确定性 KiCad 10 PCB 自动布线器</title>
   <defs>
     <linearGradient id="bg-grad-zh" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0d2248"/>
@@ -78,13 +78,13 @@
     <!-- Left Content -->
     <rect x="44" y="52" width="8" height="44" rx="4" fill="#38bdf8"/>
     <text x="68" y="84" font-size="34" font-weight="700" fill="#ffffff" letter-spacing="-0.4">TraceForge</text>
-    <text x="68" y="122" font-size="16" fill="#dbeafe">确定性 KiCad 10 PCB 自动布线适配层、JSON IR v1.0 契约与差分 DRC 套件</text>
-    <text x="68" y="148" font-size="13.5" fill="#93c5fd">/tmp 三件套安全暂存 · 差分 DRC 裁判对拍 · 原生 router-cli 引擎适配</text>
+    <text x="68" y="122" font-size="16" fill="#dbeafe">确定性 KiCad 10 PCB 自动布线器、JSON IR v1.0 与官方 DRC 核验套件</text>
+    <text x="68" y="148" font-size="13.5" fill="#93c5fd">无需 Java 与 DSN/SES 中转 · /tmp 三件套保规则 · 14 块开源板实测</text>
 
     <!-- Metric Pills -->
     <g font-size="13.5" font-weight="600">
       <rect x="68" y="182" width="152" height="38" rx="19" fill="#1e3a6d" stroke="#38bdf8" stroke-opacity="0.45"/>
-      <text x="144" y="206" text-anchor="middle" fill="#e0f2fe">KiCad 10 适配</text>
+      <text x="144" y="206" text-anchor="middle" fill="#e0f2fe">KiCad 10 布线器</text>
 
       <rect x="234" y="182" width="140" height="38" rx="19" fill="#1e3a6d" stroke="#60a5fa" stroke-opacity="0.45"/>
       <text x="304" y="206" text-anchor="middle" fill="#dbeafe">JSON IR v1.0</text>
