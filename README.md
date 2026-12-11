@@ -1,8 +1,8 @@
-# <img src="./docs/assets/logo-spider.svg" width="36" height="36" align="absmiddle" alt="TraceForge Logo" /> TraceForge
+# <img src="./docs/assets/logo-spider.svg" width="44" height="44" align="absmiddle" alt="TraceForge Logo" /> TraceForge
 
 [中文](./README.zh-CN.md) · [Architecture](#open-core-architecture) · [Pipeline](#deterministic-routing--differential-drc-loop) · [14-Board Corpus](#14-board-open-source-kicad-benchmark-corpus) · [Quick Start](#quick-start) · [Layout](#repository-layout) · [License](#license--open-core-boundary)
 
-![TraceForge — KiCad 10 PCB Routing Adapter & Open Benchmark Suite](./docs/assets/traceforge-banner.png)
+![TraceForge — KiCad 10 PCB Routing Adapter & Open Benchmark Suite](./docs/assets/traceforge-banner.svg)
 
 <p align="center">
   <a href="https://www.kicad.org/"><img alt="KiCad 10" src="https://img.shields.io/badge/KiCad-10%20pcbnew-374151?style=for-the-badge&logo=kicad&logoColor=white&labelColor=111827"></a>

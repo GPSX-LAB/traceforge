@@ -1,8 +1,8 @@
-# <img src="./docs/assets/logo-spider.svg" width="36" height="36" align="absmiddle" alt="TraceForge Logo" /> TraceForge
+# <img src="./docs/assets/logo-spider.svg" width="44" height="44" align="absmiddle" alt="TraceForge Logo" /> TraceForge
 
 [English](./README.md) · [Open-Core 架构](#open-core-架构) · [布线与 DRC 闭环](#确定性布线与差分-drc-闭环) · [14 块开源板语料](#14-块开源-kicad-基准语料库) · [快速开始](#快速开始) · [目录结构](#目录结构) · [开源边界](#开源许可与边界)
 
-![TraceForge — KiCad 10 PCB 自动布线适配层与开源基准套件](./docs/assets/traceforge-banner.png)
+![TraceForge — KiCad 10 PCB 自动布线适配层与开源基准套件](./docs/assets/traceforge-banner-zh.svg)
 
 <p align="center">
   <a href="https://www.kicad.org/"><img alt="KiCad 10" src="https://img.shields.io/badge/KiCad-10%20pcbnew-374151?style=for-the-badge&logo=kicad&logoColor=white&labelColor=111827"></a>

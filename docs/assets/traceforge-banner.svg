@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="tf-banner-title">
+  <title id="tf-banner-title">TraceForge — Deterministic KiCad 10 PCB Auto-Routing Adapter</title>
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d2248"/>
+      <stop offset="55%" stop-color="#102d5d"/>
+      <stop offset="100%" stop-color="#163b78"/>
+    </linearGradient>
+    <clipPath id="banner-clip"><rect x="0" y="0" width="1200" height="280" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#banner-clip)" font-family="Arial, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif">
+    <rect x="0" y="0" width="1200" height="280" fill="url(#bg-grad)"/>
+
+    <!-- Right-side 45-degree PCB-Trace Spider motif -->
+    <g>
+      <rect x="900" y="38" width="252" height="204" rx="14" fill="#0b1a36" fill-opacity="0.62" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.5"/>
+      <g transform="translate(1026, 136)">
+        <g fill="none" stroke="#38bdf8" stroke-opacity="0.16" stroke-width="1">
+          <polygon points="-18,-44 18,-44 44,-18 44,18 18,44 -18,44 -44,18 -44,-18"/>
+          <polygon points="-27,-66 27,-66 66,-27 66,27 27,66 -27,66 -66,27 -66,-27"/>
+          <polygon points="-36,-88 36,-88 88,-36 88,36 36,88 -36,88 -88,36 -88,-36"/>
+          <line x1="0" y1="-88" x2="0" y2="88"/>
+          <line x1="-88" y1="0" x2="88" y2="0"/>
+          <line x1="-62" y1="-62" x2="62" y2="62"/>
+          <line x1="-62" y1="62" x2="62" y2="-62"/>
+        </g>
+        <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6">
+          <path d="M-17,-30 L-34,-30 L-58,-54 L-58,-76" stroke="#f87171"/>
+          <path d="M17,-30 L34,-30 L58,-54 L58,-76" stroke="#f87171"/>
+          <path d="M-17,-24 L-50,-24 L-76,-50 L-96,-50" stroke="#38bdf8"/>
+          <path d="M17,-24 L50,-24 L76,-50 L96,-50" stroke="#38bdf8"/>
+          <path d="M-17,-18 L-46,-18 L-76,12 L-96,12" stroke="#f87171"/>
+          <path d="M17,-18 L46,-18 L76,12 L96,12" stroke="#f87171"/>
+          <path d="M-14,-12 L-32,6 L-54,6 L-74,26 L-74,64" stroke="#34d399"/>
+          <path d="M14,-12 L32,6 L54,6 L74,26 L74,64" stroke="#34d399"/>
+        </g>
+        <g fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M-4,54 L-4,72 L-14,82"/>
+          <path d="M4,54 L4,72 L14,82"/>
+        </g>
+        <g fill="none" stroke="#60a5fa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M-4,-10 L-4,2"/>
+          <path d="M4,-10 L4,2"/>
+          <path d="M-7,-38 L-7,-45 L-12,-50"/>
+          <path d="M7,-38 L7,-45 L12,-50"/>
+        </g>
+        <path d="M-11,-38 L11,-38 L17,-32 L17,-16 L11,-10 L-11,-10 L-17,-16 L-17,-32 Z" fill="#172f5c" stroke="#60a5fa" stroke-width="1.6"/>
+        <circle cx="-6" cy="-31" r="2.3" fill="#38bdf8"/>
+        <circle cx="6" cy="-31" r="2.3" fill="#38bdf8"/>
+        <path d="M-12,2 L12,2 L24,14 L24,42 L12,54 L-12,54 L-24,42 L-24,14 Z" fill="#132952" stroke="#60a5fa" stroke-width="1.6"/>
+        <path d="M0,14 L9,28 L0,42 L-9,28 Z" fill="none" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.2"/>
+        <g fill="#0b1a36" stroke="#facc15" stroke-width="1.1">
+          <circle cx="0" cy="18" r="1.8"/>
+          <circle cx="-7" cy="28" r="1.8"/>
+          <circle cx="0" cy="28" r="1.8"/>
+          <circle cx="7" cy="28" r="1.8"/>
+          <circle cx="0" cy="38" r="1.8"/>
+        </g>
+        <g fill="#0b1a36" stroke="#facc15" stroke-width="2.2">
+          <circle cx="-58" cy="-76" r="4.5"/>
+          <circle cx="58" cy="-76" r="4.5"/>
+          <circle cx="-96" cy="-50" r="4.5"/>
+          <circle cx="96" cy="-50" r="4.5"/>
+          <circle cx="-96" cy="12" r="4.5"/>
+          <circle cx="96" cy="12" r="4.5"/>
+          <circle cx="-74" cy="64" r="4.5"/>
+          <circle cx="74" cy="64" r="4.5"/>
+        </g>
+        <g fill="#0b1a36" stroke="#facc15" stroke-width="1.8">
+          <circle cx="-14" cy="82" r="3.6"/>
+          <circle cx="14" cy="82" r="3.6"/>
+          <circle cx="-12" cy="-50" r="2.4"/>
+          <circle cx="12" cy="-50" r="2.4"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- Left Content -->
+    <rect x="44" y="52" width="8" height="44" rx="4" fill="#38bdf8"/>
+    <text x="68" y="84" font-size="34" font-weight="700" fill="#ffffff" letter-spacing="-0.4">TraceForge</text>
+    <text x="68" y="122" font-size="16" fill="#dbeafe">Deterministic KiCad 10 PCB auto-routing adapter, JSON IR v1.0 spec &amp; DRC suite</text>
+    <text x="68" y="148" font-size="13.5" fill="#93c5fd">Safe /tmp triplet staging · Differential DRC oracle · Precompiled Rust core wrapper</text>
+
+    <!-- Metric Pills -->
+    <g font-size="13.5" font-weight="600">
+      <rect x="68" y="182" width="160" height="38" rx="19" fill="#1e3a6d" stroke="#38bdf8" stroke-opacity="0.45"/>
+      <text x="148" y="206" text-anchor="middle" fill="#e0f2fe">KiCad 10 pcbnew</text>
+
+      <rect x="242" y="182" width="140" height="38" rx="19" fill="#1e3a6d" stroke="#60a5fa" stroke-opacity="0.45"/>
+      <text x="312" y="206" text-anchor="middle" fill="#dbeafe">JSON IR v1.0</text>
+
+      <rect x="396" y="182" width="156" height="38" rx="19" fill="#0f5132" stroke="#34d399" stroke-opacity="0.6"/>
+      <text x="474" y="206" text-anchor="middle" fill="#d1fae5">14 OSS Boards</text>
+
+      <rect x="566" y="182" width="172" height="38" rx="19" fill="#1e3a6d" stroke="#93c5fd" stroke-opacity="0.45"/>
+      <text x="652" y="206" text-anchor="middle" fill="#e2e8f0">Open-Core · MIT</text>
+    </g>
+
+    <text x="68" y="250" font-size="12" fill="#94a3b8">GPSX LAB LLC · https://github.com/GPSX-LAB/traceforge</text>
+  </g>
+</svg>
